@@ -1,0 +1,12 @@
+{
+  "name": "cloudpilot-demo-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal deployment and live logging test fixture for CloudPilot",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
